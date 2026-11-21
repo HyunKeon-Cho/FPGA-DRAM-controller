@@ -1,0 +1,6 @@
+--cpu Cortex-M0
+".\main.o"
+".\edk_driver.o"
+".\cm0dsasm.o"
+--strict --scatter ".\Device\bram.sct"
+--summary_stderr --info summarysizes -o .\code.axf

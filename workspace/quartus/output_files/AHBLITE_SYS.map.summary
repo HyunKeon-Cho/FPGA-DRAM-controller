@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Sat Nov 21 18:51:52 2026
+Quartus Prime Version : 22.1std.0 Build 915 10/25/2022 SC Lite Edition
+Revision Name : AHBLITE_SYS
+Top-level Entity Name : AHBLITE_SYS
+Family : Cyclone IV E
+Total logic elements : 125,508
+    Total combinational functions : 67,678
+    Dedicated logic registers : 67,265
+Total registers : 67265
+Total pins : 150
+Total virtual pins : 0
+Total memory bits : 159,744
+Embedded Multiplier 9-bit elements : 6
+Total PLLs : 0

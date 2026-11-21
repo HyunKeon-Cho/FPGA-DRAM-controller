@@ -1,0 +1,63 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: •ÏVision V5.43.1.0
+Copyright (C) 2025 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: cho hyunkeon, konkuk univ, LIC=----
+ 
+Tool Versions:
+Toolchain:       MDK-Lite  Version: 5.43.0.0
+Toolchain Path:  C:\Users\zlak0\AppData\Local\Keil_v5\ARM\ARMCLANG\Bin
+C Compiler:      ArmClang.exe V6.24
+Assembler:       Armasm.exe V6.24
+Linker/Locator:  ArmLink.exe V6.24
+Library Manager: ArmAr.exe V6.24
+Hex Converter:   FromElf.exe V6.24
+CPU DLL:         SARMCM3.DLL V5.43.0.0
+Dialog DLL:      DARMCM1.DLL V1.19.6.0
+Target DLL:      CMSIS_AGDI.dll V1.33.24.0
+Dialog DLL:      TARMCM1.DLL V1.14.6.0
+ 
+<h2>Project:</h2>
+C:\Users\zlak0\Desktop\IDEC\FPGA-SRAM-controller\workspace\keil\Arm_SoC.uvprojx
+Project File Date:  11/21/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V6.24', folder: 'C:\Users\zlak0\AppData\Local\Keil_v5\ARM\ARMCLANG\Bin'
+Build target 'DesignStart'
+compiling main.c...
+linking...
+.\code.axf: Warning: L6305W: Image does not have an entry point. (Not specified or not set due to multiple choices.)
+Program Size: Code=1068 RO-data=144 RW-data=24 ZI-data=5480  
+Finished: 0 information, 1 warning and 0 error messages.
+After Build - User command #1: fromelf -cvf code.axf --vhx --32x1 -o code.hex
+After Build - User command #2: fromelf -cvf code.axf -o disasm.txt
+".\code.axf" - 0 Error(s), 1 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS.6.4.0.pack
+                ARM::CMSIS@6.4.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 6.4.0
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.Cortex_DFP.1.1.0.pack
+                ARM::Cortex_DFP@1.1.0
+                ARM Cortex Reference Subsystems Device Family Pack
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_DesignStart
+  C:/Users/zlak0/AppData/Local/Arm/Packs/ARM/CMSIS/6.4.0/CMSIS/Core/Include
+  C:/Users/zlak0/AppData/Local/Arm/Packs/ARM/Cortex_DFP/1.1.0/Device/ARMCM0/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE@6.4.0
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>

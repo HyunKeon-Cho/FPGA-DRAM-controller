@@ -1,0 +1,13 @@
+LR_BRAM 0x00000000 0x00002000 {
+    ER_CODE 0x00000000 {
+        *.o (RESET, +First)
+        *(InRoot$$Sections)
+        .ANY (+RO)
+    }
+    RW_DATA +0 {
+        .ANY (+RW +ZI)
+    }
+    RW_STACK 0x00001E00 UNINIT 0x00000200 {
+        cm0dsasm.o (STACK)
+    }
+}

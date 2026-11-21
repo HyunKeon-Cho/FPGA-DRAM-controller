@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="C:/Users/zlak0/Desktop/IDEC/FPGA-SRAM-controller/.log/wave_viewer/23070-20125-6285/behav_tb.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_AHB2SRAM" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="17.118301867 ms"></ZoomStartTime>
+      <ZoomEndTime time="125.918301868 ms"></ZoomEndTime>
+      <Cursor1Time time="35.251635200 ms"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="177"></NameColumnWidth>
+      <ValueColumnWidth column_width="58"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="56" />
+   <wvobject fp_name="/tb_AHB2SRAM/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/nreset" type="logic">
+      <obj_property name="ElementShortName">nreset</obj_property>
+      <obj_property name="ObjectShortName">nreset</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider44">
+      <obj_property name="label">RESULT</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/HEX0" type="array">
+      <obj_property name="ElementShortName">HEX0[6:0]</obj_property>
+      <obj_property name="ObjectShortName">HEX0[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/HEX1" type="array">
+      <obj_property name="ElementShortName">HEX1[6:0]</obj_property>
+      <obj_property name="ObjectShortName">HEX1[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/HEX2" type="array">
+      <obj_property name="ElementShortName">HEX2[6:0]</obj_property>
+      <obj_property name="ObjectShortName">HEX2[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/HEX3" type="array">
+      <obj_property name="ElementShortName">HEX3[6:0]</obj_property>
+      <obj_property name="ObjectShortName">HEX3[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/HEX4" type="array">
+      <obj_property name="ElementShortName">HEX4[6:0]</obj_property>
+      <obj_property name="ObjectShortName">HEX4[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/HEX5" type="array">
+      <obj_property name="ElementShortName">HEX5[6:0]</obj_property>
+      <obj_property name="ObjectShortName">HEX5[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/HEX6" type="array">
+      <obj_property name="ElementShortName">HEX6[6:0]</obj_property>
+      <obj_property name="ObjectShortName">HEX6[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/HEX7" type="array">
+      <obj_property name="ElementShortName">HEX7[6:0]</obj_property>
+      <obj_property name="ObjectShortName">HEX7[6:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider44">
+      <obj_property name="label">AHB-Lite</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/HCLK" type="logic">
+      <obj_property name="ElementShortName">HCLK</obj_property>
+      <obj_property name="ObjectShortName">HCLK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/HRESETn" type="logic">
+      <obj_property name="ElementShortName">HRESETn</obj_property>
+      <obj_property name="ObjectShortName">HRESETn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/HSEL" type="logic">
+      <obj_property name="ElementShortName">HSEL</obj_property>
+      <obj_property name="ObjectShortName">HSEL</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/HTRANS" type="array">
+      <obj_property name="ElementShortName">HTRANS[1:0]</obj_property>
+      <obj_property name="ObjectShortName">HTRANS[1:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/HSIZE" type="array">
+      <obj_property name="ElementShortName">HSIZE[2:0]</obj_property>
+      <obj_property name="ObjectShortName">HSIZE[2:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/HREADYOUT" type="logic">
+      <obj_property name="ElementShortName">HREADYOUT</obj_property>
+      <obj_property name="ObjectShortName">HREADYOUT</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/HREADY" type="logic">
+      <obj_property name="ElementShortName">HREADY</obj_property>
+      <obj_property name="ObjectShortName">HREADY</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider44">
+      <obj_property name="label">AHB-Lite : Data</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/HSEL" type="logic">
+      <obj_property name="ElementShortName">HSEL</obj_property>
+      <obj_property name="ObjectShortName">HSEL</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/HADDR" type="array">
+      <obj_property name="ElementShortName">HADDR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">HADDR[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/HRDATA" type="array">
+      <obj_property name="ElementShortName">HRDATA[31:0]</obj_property>
+      <obj_property name="ObjectShortName">HRDATA[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/HWRITE" type="logic">
+      <obj_property name="ElementShortName">HWRITE</obj_property>
+      <obj_property name="ObjectShortName">HWRITE</obj_property>
+      <obj_property name="CustomSignalColor">#808000</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/HADDR" type="array">
+      <obj_property name="ElementShortName">HADDR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">HADDR[31:0]</obj_property>
+      <obj_property name="CustomSignalColor">#808000</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/HWDATA" type="array">
+      <obj_property name="ElementShortName">HWDATA[31:0]</obj_property>
+      <obj_property name="ObjectShortName">HWDATA[31:0]</obj_property>
+      <obj_property name="CustomSignalColor">#808000</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider44">
+      <obj_property name="label">FSM : address phase</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/aphase_hk" type="logic">
+      <obj_property name="ElementShortName">aphase_hk</obj_property>
+      <obj_property name="ObjectShortName">aphase_hk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/aphase_addr" type="array">
+      <obj_property name="ElementShortName">aphase_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">aphase_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/aphase_we" type="logic">
+      <obj_property name="ElementShortName">aphase_we</obj_property>
+      <obj_property name="ObjectShortName">aphase_we</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/aphese_size" type="array">
+      <obj_property name="ElementShortName">aphese_size[2:0]</obj_property>
+      <obj_property name="ObjectShortName">aphese_size[2:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider44">
+      <obj_property name="label">FSM : address phase</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/cstate" type="array">
+      <obj_property name="ElementShortName">cstate[2:0]</obj_property>
+      <obj_property name="ObjectShortName">cstate[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/dphase_rdata" type="array">
+      <obj_property name="ElementShortName">dphase_rdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dphase_rdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/dphase_wdata" type="array">
+      <obj_property name="ElementShortName">dphase_wdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dphase_wdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/dphase_len" type="logic">
+      <obj_property name="ElementShortName">dphase_len</obj_property>
+      <obj_property name="ObjectShortName">dphase_len</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/dphase_cnt" type="array">
+      <obj_property name="ElementShortName">dphase_cnt[1:0]</obj_property>
+      <obj_property name="ObjectShortName">dphase_cnt[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/dphase_done" type="logic">
+      <obj_property name="ElementShortName">dphase_done</obj_property>
+      <obj_property name="ObjectShortName">dphase_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/dphase_buf" type="array">
+      <obj_property name="ElementShortName">dphase_buf[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dphase_buf[15:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider44">
+      <obj_property name="label">SRAM</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/SRAM_CE_N" type="logic">
+      <obj_property name="ElementShortName">SRAM_CE_N</obj_property>
+      <obj_property name="ObjectShortName">SRAM_CE_N</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/SRAM_OE_N" type="logic">
+      <obj_property name="ElementShortName">SRAM_OE_N</obj_property>
+      <obj_property name="ObjectShortName">SRAM_OE_N</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/SRAM_ADDR" type="array">
+      <obj_property name="ElementShortName">SRAM_ADDR[19:0]</obj_property>
+      <obj_property name="ObjectShortName">SRAM_ADDR[19:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/SRAM_DQ" type="array">
+      <obj_property name="ElementShortName">SRAM_DQ[15:0]</obj_property>
+      <obj_property name="ObjectShortName">SRAM_DQ[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="vbus172" type="vbus">
+      <obj_property name="label">SRAM_write_enable</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/SRAM_WE_N" type="logic">
+         <obj_property name="ElementShortName">SRAM_WE_N</obj_property>
+         <obj_property name="ObjectShortName">SRAM_WE_N</obj_property>
+         <obj_property name="CustomSignalColor">#808000</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/SRAM_CE_N" type="logic">
+         <obj_property name="ElementShortName">SRAM_CE_N</obj_property>
+         <obj_property name="ObjectShortName">SRAM_CE_N</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/SRAM_ADDR" type="array">
+      <obj_property name="ElementShortName">SRAM_ADDR[19:0]</obj_property>
+      <obj_property name="ObjectShortName">SRAM_ADDR[19:0]</obj_property>
+      <obj_property name="CustomSignalColor">#808000</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/SRAM_DQ" type="array">
+      <obj_property name="ElementShortName">SRAM_DQ[15:0]</obj_property>
+      <obj_property name="ObjectShortName">SRAM_DQ[15:0]</obj_property>
+      <obj_property name="CustomSignalColor">#808000</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/SRAM_UB_N" type="logic">
+      <obj_property name="ElementShortName">SRAM_UB_N</obj_property>
+      <obj_property name="ObjectShortName">SRAM_UB_N</obj_property>
+      <obj_property name="CustomSignalColor">#808000</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/SRAM_LB_N" type="logic">
+      <obj_property name="ElementShortName">SRAM_LB_N</obj_property>
+      <obj_property name="ObjectShortName">SRAM_LB_N</obj_property>
+      <obj_property name="CustomSignalColor">#808000</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider44">
+      <obj_property name="label">FSM : state</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/is_IDLE" type="logic">
+      <obj_property name="ElementShortName">is_IDLE</obj_property>
+      <obj_property name="ObjectShortName">is_IDLE</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/is_READ" type="logic">
+      <obj_property name="ElementShortName">is_READ</obj_property>
+      <obj_property name="ObjectShortName">is_READ</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/is_WRITE" type="logic">
+      <obj_property name="ElementShortName">is_WRITE</obj_property>
+      <obj_property name="ObjectShortName">is_WRITE</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/MEM_DEPTH" type="array">
+      <obj_property name="ElementShortName">MEM_DEPTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MEM_DEPTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/DATA_BITWIDTH" type="array">
+      <obj_property name="ElementShortName">DATA_BITWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DATA_BITWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_AHB2SRAM/SoC/uAHB2SRAM/BASE_ADDR" type="array">
+      <obj_property name="ElementShortName">BASE_ADDR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BASE_ADDR[31:0]</obj_property>
+   </wvobject>
+</wave_config>

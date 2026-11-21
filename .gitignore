@@ -1,0 +1,4 @@
+.log
+.workspace
+/workspace/quartus/db/*.flock
+FPGA
