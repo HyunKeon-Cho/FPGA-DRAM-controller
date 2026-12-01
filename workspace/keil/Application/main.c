@@ -1,111 +1,74 @@
-#include "EDK_CM.h"
-#include "edk_driver.h"
-#include "core_cm0.h"			// CMSIS header
-#include <stdlib.h>
+#ifndef  __EDK_DRIVER_H__
+#define  __EDK_DRIVER_H__
 
-//---------------------------------------------
-// Define
-//---------------------------------------------
-#define RAND_N	 (1U << 20)
+//--------------------------------------------------------
+// Peripheral driver header file
+//--------------------------------------------------------
+#include <stdint.h>
+#include "core_cm0.h"           // Cortex-M3 processor and core peripherals
 
-//---------------------------------------------
-// value
-//---------------------------------------------
-SEG_TypeDef seg_seq = {
-	.HEX03 = 0x0000,
-	.HEX45 = 0x00,
-	.HEX67 = 0xE0
-};
+//--------------------------------------------------------
+//           Peripheral memory map    
+//--------------------------------------------------------
 
-SEG_TypeDef seg_rand = {
-	.HEX03 = 0x0000,
-	.HEX45 = 0x00,
-	.HEX67 = 0xA0
-};
+#define AHB_VGA_BASE        0x50000000
+#define AHB_SRAM_BASE   		0x51000000
+#define AHB_SEG_BASE        0x52000000
+#define AHB_TIMER_BASE      0x53000000
 
-// loop
-volatile int i=0;
+//--------------------------------------------------------
+//           Peripheral type define    
+//--------------------------------------------------------
+// Timer define
+typedef struct {
+    volatile unsigned int INITVALUE;        
+    volatile unsigned int CURVALUE;         
+    volatile unsigned int CONTROL;       
+    volatile unsigned int CLEAR;        
+} TIMER_TypeDef;
 
-// buf
-volatile int temp;
-volatile int temp0;
+// SRAM
+#define SRAM_CAPACITY (1U<<19)
 
-// display state
-int is_seq = 0;
-
-//---------------------------------------------
-// tb
-//---------------------------------------------
-void tb_SRAM_sequential() {
-	int send = 0;
-	int fail = 0;
-	
-	for (i=0; i<SRAM_CAPACITY; i++) {
-		SRAM_write(i, i);
-		seg_seq.HEX03++;
-	}
-	
-	for (i=0; i<SRAM_CAPACITY; i++) {
-		SRAM_read(i, (int*)&temp);
-		
-		if(i != temp) seg_seq.HEX45++;
-	}
-	seg_seq.HEX67 = 0xEA;
-}
-
-void tb_SRAM_random() {
-	int send = 0;
-	int fail = 0;
-	
-	for (i=0; i<RAND_N; i++) {
-		temp = rand() % SRAM_CAPACITY;
-		SRAM_write((unsigned int)temp, temp);
-		
-		seg_rand.HEX03++;
-	}
-	
-	for (i=0; i<RAND_N; i++) {
-		temp = rand() % SRAM_CAPACITY;
-		SRAM_read(temp, (int*)&temp0);
-		
-		if(temp != temp0) seg_seq.HEX45++;
-	}
-	seg_rand.HEX67 = 0xAA;
-}
-
-//---------------------------------------------
-// main
-//---------------------------------------------
-int main(void)
+// SEG define 
+typedef struct
 {
-	// init
-	srand(999); 
-	
-	NVIC_SetPriority(Timer_IRQn, 0x00);
-	NVIC_EnableIRQ(Timer_IRQn);
-	timer_configure(50000000, 1, 1);
-	timer_enable();
-	
-	// run tb
-	tb_SRAM_sequential();
-	tb_SRAM_random();
-	
-	while(1) {}
-}
+    volatile unsigned int HEX03;  
+    volatile unsigned int HEX45;  
+    volatile unsigned int HEX67;   
+} SEG_TypeDef;
 
-//---------------------------------------------
-// interrupt
-//---------------------------------------------
-void TIMER_ISR()
+// VGA define 
+typedef struct
 {
-	timer_irq_clear();
-	
-	if (is_seq) {
-		SEG_update(seg_rand);
-		is_seq = 0;
-	}
-	else {
-		SEG_update(seg_seq);
-		is_seq = 1;
-	}
-}
+    volatile unsigned int CONSOLE;        
+    volatile unsigned int IMG; 
+} VGA_TypeDef;
+
+
+//--------------------------------------------------------
+// Peripheral instances define
+//--------------------------------------------------------
+
+#define SRAM         AHB_SRAM_BASE 
+#define SEG         ((SEG_TypeDef *)       AHB_SEG_BASE  )
+#define VGA         ((VGA_TypeDef *)       AHB_VGA_BASE   )
+#define TIMER ((TIMER_TypeDef *)      AHB_TIMER_BASE )
+
+
+//--------------------------------------------------------
+// Peripheral driver functions
+//--------------------------------------------------------
+
+void SEG_update(SEG_TypeDef indata);
+
+int  SRAM_read(unsigned int addr, int * data);
+int SRAM_write(unsigned int addr, int data);
+
+void vga_draw_pixel(int rgb, int img_y, int img_x);									// Draw a pixel
+
+void timer_configure(int load_value, int prescale, int mode);		// Configure TIMER
+void timer_enable(void);       																	// Enable TIMER
+void timer_disable(void);       																// Disable TIMER
+void timer_irq_clear(void);     																// Clear TIMER IRQ
+#endif
